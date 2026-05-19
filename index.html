@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Futuristic AI-themed portfolio of Agalya Subramaniam, AI Enthusiast, Prompt Engineer, and CSE (IoT) Student. Discover innovative projects, skills, and certifications.">
+    <title>Agalya Subramaniam | Futuristic AI Portfolio</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@400;500;700;900&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Library for Scroll Animations -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+    
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+
+    <!-- Custom Cursor Glow -->
+    <div class="cursor-glow" id="customCursor"></div>
+    <div class="cursor-dot" id="customCursorDot"></div>
+
+    <!-- Background Music Canvas (Optional visualizer) & Controls -->
+    <div class="music-control" id="musicControl" title="Toggle Sci-Fi Ambient Music">
+        <div class="music-waves" id="musicWaves">
+            <span></span><span></span><span></span><span></span>
+        </div>
+        <i class="fas fa-volume-mute" id="musicIcon"></i>
+        <span class="music-text">AMBIENT SOUND</span>
+    </div>
+
+    <!-- Theme Toggle -->
+    <div class="theme-toggle" id="themeToggle" title="Toggle Theme Matrix">
+        <i class="fas fa-moon" id="themeIcon"></i>
+    </div>
+
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar" id="scrollProgress"></div>
+    </div>
+
+    <!-- PRELOADER / LOADING SCREEN -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-content">
+            <div class="cyber-circle">
+                <div class="inner-cyber"></div>
+            </div>
+            <h2 class="loader-title">INITIALIZING SYSTEM</h2>
+            <div class="loader-bar-container">
+                <div class="loader-bar" id="loaderBar"></div>
+            </div>
+            <p class="loader-status">CONNECTING TO NEURAL NETWORK...</p>
+        </div>
+    </div>
+
+    <!-- NAVIGATION BAR -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>AGALYA<span class="logo-dot">.AI</span><span class="logo-bracket">&gt;</span>
+            </a>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+                <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                <li class="nav-item"><a href="#education" class="nav-link">Education</a></li>
+                <li class="nav-item"><a href="#certifications" class="nav-link">Certifications</a></li>
+                <li class="nav-item"><a href="#resume" class="nav-link">Resume</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- FLOATING GRADIENT BLOBS -->
+    <div class="gradient-blobs">
+        <div class="blob blob-purple"></div>
+        <div class="blob blob-blue"></div>
+        <div class="blob blob-cyan"></div>
+    </div>
+
+    <!-- HERO SECTION -->
+    <header class="hero-section" id="home">
+        <!-- Particle Background -->
+        <div id="particles-js" class="particles-container"></div>
+        <div class="grid-overlay"></div>
+
+        <div class="hero-container">
+            <div class="hero-text-content" data-aos="fade-right" data-aos-duration="1200">
+                <div class="cyber-badge">SYSTEM STABLE // PORTFOLIO V2.6</div>
+                <h1 class="hero-name">AGALYA SUBRAMANIAM</h1>
+                <h2 class="hero-role">
+                    I am a <span class="typing-text" id="typingElement"></span>
+                </h2>
+                <p class="hero-tagline">“Building Intelligent Experiences with AI & Creativity”</p>
+                
+                <div class="hero-ctas">
+                    <a href="#projects" class="btn btn-primary btn-glow">
+                        <span>EXPLORE MY WORK</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#resume" class="btn btn-secondary">
+                        <span>DOWNLOAD RESUME</span>
+                        <i class="fas fa-download"></i>
+                    </a>
+                </div>
+
+                <div class="hero-socials">
+                    <a href="https://www.linkedin.com/in/agalya-subramaniam-22ab86382" target="_blank" class="social-icon" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="mailto:agalma2007@gmail.com" class="social-icon" title="Email"><i class="far fa-envelope"></i></a>
+                    <a href="#" class="social-icon" title="GitHub"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+
+            <div class="hero-visual-content" data-aos="fade-left" data-aos-duration="1200">
+                <div class="avatar-container">
+                    <div class="avatar-glow-ring"></div>
+                    <div class="avatar-glow-ring secondary"></div>
+                    <div class="avatar-card">
+                        <!-- Holographic futuristic scan effect -->
+                        <div class="scanner-line"></div>
+                        <div class="hud-frame">
+                            <span class="hud-corner top-left"></span>
+                            <span class="hud-corner top-right"></span>
+                            <span class="hud-corner bottom-left"></span>
+                            <span class="hud-corner bottom-right"></span>
+                        </div>
+                        <!-- Canvas fallback or futuristic graphic placeholder -->
+                        <div class="avatar-img-placeholder">
+                            <i class="fas fa-robot avatar-main-icon"></i>
+                            <div class="neural-nodes">
+                                <span class="node n1"></span>
+                                <span class="node n2"></span>
+                                <span class="node n3"></span>
+                                <span class="node n4"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <a href="#about" class="scroll-indicator" title="Scroll Down">
+            <span class="scroll-text">SCROLL TO INIT</span>
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+        </a>
+    </header>
+
+    <!-- ABOUT SECTION -->
+    <section class="about-section section-padding" id="about">
+        <div class="section-container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">// 01. CORE PROFILE</span>
+                <h2 class="section-title">ABOUT AGALYA</h2>
+                <div class="title-line"></div>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-visual" data-aos="fade-right">
+                    <div class="interactive-glow-card about-card-3d">
+                        <div class="card-glow-overlay"></div>
+                        <div class="tech-grid-bg"></div>
+                        <div class="about-card-content">
+                            <div class="tech-icon-container">
+                                <i class="fas fa-brain floating-tech-icon" style="--d: 0s;"></i>
+                                <i class="fas fa-code floating-tech-icon" style="--d: 1.5s;"></i>
+                                <i class="fas fa-network-wired floating-tech-icon" style="--d: 3s;"></i>
+                                <i class="fas fa-shield-alt floating-tech-icon" style="--d: 4.5s;"></i>
+                            </div>
+                            <div class="hologram-effect"></div>
+                            <div class="stat-box-container">
+                                <div class="stat-box">
+                                    <h3 class="stat-number" data-target="99">0</h3>
+                                    <p class="stat-label">AI Accuracy</p>
+                                </div>
+                                <div class="stat-box">
+                                    <h3 class="stat-number" data-target="10">0</h3>
+                                    <p class="stat-label">Core Skills</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-text-content" data-aos="fade-left">
+                    <h3 class="about-greeting">Harnessing the Power of IoT, Cybersecurity & AI</h3>
+                    <p class="about-bio">
+                        I am Agalya Subramaniam, a first-year B.E Computer Science and Engineering (IoT and Cybersecurity including Blockchain) student at SNS College of Technology.
+                    </p>
+                    <p class="about-bio">
+                        I am passionate about Prompt Engineering, Generative AI, Web Development, and creating intelligent digital experiences. I enjoy transforming ideas into futuristic solutions using technology.
+                    </p>
+                    
+                    <div class="academic-details-mini">
+                        <div class="detail-item">
+                            <span class="detail-label">Institution</span>
+                            <span class="detail-value">SNS College of Technology</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Degree</span>
+                            <span class="detail-value">B.E Computer Science and Engineering (IoT)</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Focus Areas</span>
+                            <span class="detail-value">AI, Prompt Eng., Blockchain & Cyber Sec.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section class="skills-section section-padding" id="skills">
+        <div class="section-container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">// 02. SYSTEM CAPABILITIES</span>
+                <h2 class="section-title">SKILL MATRIX</h2>
+                <div class="title-line"></div>
+            </div>
+
+            <div class="skills-grid">
+                <!-- Python Skill Card -->
+                <div class="skill-card-container" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="skill-card tilt-card">
+                        <div class="skill-glow"></div>
+                        <div class="skill-icon"><i class="fab fa-python"></i></div>
+                        <h3 class="skill-name">Python</h3>
+                        <div class="progress-radial" data-percent="85">
+                            <svg class="radial-svg" viewBox="0 0 100 100">
+                                <circle class="radial-bg" cx="50" cy="50" r="40"></circle>
+                                <circle class="radial-bar" cx="50" cy="50" r="40" style="stroke-dashoffset: 251.2;"></circle>
+                            </svg>
+                            <span class="radial-percentage">0%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Prompt Engineering -->
+                <div class="skill-card-container" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="skill-card tilt-card">
+                        <div class="skill-glow"></div>
+                        <div class="skill-icon"><i class="fas fa-terminal"></i></div>
+                        <h3 class="skill-name">Prompt Engineering</h3>
+                        <div class="progress-radial" data-percent="95">
+                            <svg class="radial-svg" viewBox="0 0 100 100">
+                                <circle class="radial-bg" cx="50" cy="50" r="40"></circle>
+                                <circle class="radial-bar" cx="50" cy="50" r="40" style="stroke-dashoffset: 251.2;"></circle>
+                            </svg>
+                            <span class="radial-percentage">0%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Generative AI -->
+                <div class="skill-card-container" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="skill-card tilt-card">
+                        <div class="skill-glow"></div>
+                        <div class="skill-icon"><i class="fas fa-microchip"></i></div>
+                        <h3 class="skill-name">Generative AI</h3>
+                        <div class="progress-radial" data-percent="90">
+                            <svg class="radial-svg" viewBox="0 0 100 100">
+                                <circle class="radial-bg" cx="50" cy="50" r="40"></circle>
+                                <circle class="radial-bar" cx="50" cy="50" r="40" style="stroke-dashoffset: 251.2;"></circle>
+                            </svg>
+                            <span class="radial-percentage">0%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Web Development -->
+                <div class="skill-card-container" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="skill-card tilt-card">
+                        <div class="skill-glow"></div>
+                        <div class="skill-icon"><i class="fas fa-laptop-code"></i></div>
+                        <h3 class="skill-name">Web Development</h3>
+                        <div class="progress-radial" data-percent="80">
+                            <svg class="radial-svg" viewBox="0 0 100 100">
+                                <circle class="radial-bg" cx="50" cy="50" r="40"></circle>
+                                <circle class="radial-bar" cx="50" cy="50" r="40" style="stroke-dashoffset: 251.2;"></circle>
+                            </svg>
+                            <span class="radial-percentage">0%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Problem Solving -->
+                <div class="skill-card-container" data-aos="zoom-in" data-aos-delay="500">
+                    <div class="skill-card tilt-card">
+                        <div class="skill-glow"></div>
+                        <div class="skill-icon"><i class="fas fa-lightbulb"></i></div>
+                        <h3 class="skill-name">Problem Solving</h3>
+                        <div class="progress-radial" data-percent="85">
+                            <svg class="radial-svg" viewBox="0 0 100 100">
+                                <circle class="radial-bg" cx="50" cy="50" r="40"></circle>
+                                <circle class="radial-bar" cx="50" cy="50" r="40" style="stroke-dashoffset: 251.2;"></circle>
+                            </svg>
+                            <span class="radial-percentage">0%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Leadership -->
+                <div class="skill-card-container" data-aos="zoom-in" data-aos-delay="600">
+                    <div class="skill-card tilt-card">
+                        <div class="skill-glow"></div>
+                        <div class="skill-icon"><i class="fas fa-crown"></i></div>
+                        <h3 class="skill-name">Leadership</h3>
+                        <div class="progress-radial" data-percent="75">
+                            <svg class="radial-svg" viewBox="0 0 100 100">
+                                <circle class="radial-bg" cx="50" cy="50" r="40"></circle>
+                                <circle class="radial-bar" cx="50" cy="50" r="40" style="stroke-dashoffset: 251.2;"></circle>
+                            </svg>
+                            <span class="radial-percentage">0%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Teamwork -->
+                <div class="skill-card-container" data-aos="zoom-in" data-aos-delay="700">
+                    <div class="skill-card tilt-card">
+                        <div class="skill-glow"></div>
+                        <div class="skill-icon"><i class="fas fa-users"></i></div>
+                        <h3 class="skill-name">Teamwork</h3>
+                        <div class="progress-radial" data-percent="85">
+                            <svg class="radial-svg" viewBox="0 0 100 100">
+                                <circle class="radial-bg" cx="50" cy="50" r="40"></circle>
+                                <circle class="radial-bar" cx="50" cy="50" r="40" style="stroke-dashoffset: 251.2;"></circle>
+                            </svg>
+                            <span class="radial-percentage">0%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Communication -->
+                <div class="skill-card-container" data-aos="zoom-in" data-aos-delay="800">
+                    <div class="skill-card tilt-card">
+                        <div class="skill-glow"></div>
+                        <div class="skill-icon"><i class="fas fa-comments"></i></div>
+                        <h3 class="skill-name">Communication</h3>
+                        <div class="progress-radial" data-percent="90">
+                            <svg class="radial-svg" viewBox="0 0 100 100">
+                                <circle class="radial-bg" cx="50" cy="50" r="40"></circle>
+                                <circle class="radial-bar" cx="50" cy="50" r="40" style="stroke-dashoffset: 251.2;"></circle>
+                            </svg>
+                            <span class="radial-percentage">0%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Design Thinking -->
+                <div class="skill-card-container" data-aos="zoom-in" data-aos-delay="900">
+                    <div class="skill-card tilt-card">
+                        <div class="skill-glow"></div>
+                        <div class="skill-icon"><i class="fas fa-palette"></i></div>
+                        <h3 class="skill-name">Design Thinking</h3>
+                        <div class="progress-radial" data-percent="80">
+                            <svg class="radial-svg" viewBox="0 0 100 100">
+                                <circle class="radial-bg" cx="50" cy="50" r="40"></circle>
+                                <circle class="radial-bar" cx="50" cy="50" r="40" style="stroke-dashoffset: 251.2;"></circle>
+                            </svg>
+                            <span class="radial-percentage">0%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Time Management -->
+                <div class="skill-card-container" data-aos="zoom-in" data-aos-delay="1000">
+                    <div class="skill-card tilt-card">
+                        <div class="skill-glow"></div>
+                        <div class="skill-icon"><i class="fas fa-hourglass-half"></i></div>
+                        <h3 class="skill-name">Time Management</h3>
+                        <div class="progress-radial" data-percent="85">
+                            <svg class="radial-svg" viewBox="0 0 100 100">
+                                <circle class="radial-bg" cx="50" cy="50" r="40"></circle>
+                                <circle class="radial-bar" cx="50" cy="50" r="40" style="stroke-dashoffset: 251.2;"></circle>
+                            </svg>
+                            <span class="radial-percentage">0%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section class="projects-section section-padding" id="projects">
+        <div class="section-container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">// 03. NEURAL PROJECTS</span>
+                <h2 class="section-title">FEATURED DEPLOYMENTS</h2>
+                <div class="title-line"></div>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card tilt-card" data-aos="fade-up" data-aos-delay="100" data-project="1">
+                    <div class="project-glow"></div>
+                    <div class="project-inner">
+                        <div class="project-image-wrapper">
+                            <div class="project-placeholder-visual color-1">
+                                <i class="fas fa-graduation-cap proj-icon"></i>
+                                <div class="scanner-line"></div>
+                                <span class="proj-badge">AI EDUCATION</span>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">AI in Education with Copilot</h3>
+                            <p class="project-description">
+                                An AI-powered educational assistant that analyzes learning styles and generates adaptive 30-day personalized learning roadmaps with curated study resources.
+                            </p>
+                            <div class="project-tech-tags">
+                                <span>Copilot AI</span>
+                                <span>LLMs</span>
+                                <span>Prompt Eng.</span>
+                                <span>HTML/JS</span>
+                            </div>
+                            <div class="project-links">
+                                <button class="btn-project-action open-modal-btn" data-project="1">
+                                    <span>Details</span>
+                                    <i class="fas fa-info-circle"></i>
+                                </button>
+                                <a href="#" class="btn-project-action">
+                                    <span>Demo</span>
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="#" class="btn-project-action">
+                                    <span>GitHub</span>
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card tilt-card" data-aos="fade-up" data-aos-delay="200" data-project="2">
+                    <div class="project-glow"></div>
+                    <div class="project-inner">
+                        <div class="project-image-wrapper">
+                            <div class="project-placeholder-visual color-2">
+                                <i class="fas fa-cubes proj-icon"></i>
+                                <div class="scanner-line"></div>
+                                <span class="proj-badge">SUPPLY CHAIN</span>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">AI Supply Chain Intelligence</h3>
+                            <p class="project-description">
+                                An AI-driven smart supply chain system that helps departmental stores optimize costs and improve business decisions using intelligent analytics.
+                            </p>
+                            <div class="project-tech-tags">
+                                <span>Generative AI</span>
+                                <span>Python</span>
+                                <span>Data Analytics</span>
+                                <span>Predictive AI</span>
+                            </div>
+                            <div class="project-links">
+                                <button class="btn-project-action open-modal-btn" data-project="2">
+                                    <span>Details</span>
+                                    <i class="fas fa-info-circle"></i>
+                                </button>
+                                <a href="#" class="btn-project-action">
+                                    <span>Demo</span>
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="#" class="btn-project-action">
+                                    <span>GitHub</span>
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECT DETAILS MODAL -->
+    <div class="modal" id="projectModal">
+        <div class="modal-overlay" id="modalOverlay"></div>
+        <div class="modal-wrapper">
+            <button class="modal-close-btn" id="modalClose">&times;</button>
+            <div class="modal-glow-bg"></div>
+            <div class="modal-content" id="modalContent">
+                <!-- Content injected via JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- EDUCATION SECTION -->
+    <section class="education-section section-padding" id="education">
+        <div class="section-container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">// 04. ACADEMIC SEQUENCE</span>
+                <h2 class="section-title">EDUCATION PATHWAY</h2>
+                <div class="title-line"></div>
+            </div>
+
+            <div class="timeline-container">
+                <div class="timeline-line">
+                    <div class="timeline-progress" id="timelineProgress"></div>
+                </div>
+
+                <!-- Timeline Node 1 -->
+                <div class="timeline-node left" data-aos="fade-right">
+                    <div class="timeline-dot-wrapper">
+                        <div class="timeline-dot glow-cyan"></div>
+                    </div>
+                    <div class="timeline-card">
+                        <div class="timeline-glow"></div>
+                        <span class="timeline-date">2025 – 2029</span>
+                        <h3 class="timeline-institution">SNS College of Technology</h3>
+                        <h4 class="timeline-degree">B.E. Computer Science and Engineering (IoT and Cybersecurity including Blockchain)</h4>
+                        <p class="timeline-description">
+                            Engaged in advanced technical studies involving IoT architectures, Cyber defense tactics, and decentralized blockchain systems. Actively developing deep insights into Generative AI applications.
+                        </p>
+                        <span class="timeline-badge">Undergraduate Study</span>
+                    </div>
+                </div>
+
+                <!-- Timeline Node 2 -->
+                <div class="timeline-node right" data-aos="fade-left">
+                    <div class="timeline-dot-wrapper">
+                        <div class="timeline-dot glow-purple"></div>
+                    </div>
+                    <div class="timeline-card">
+                        <div class="timeline-glow"></div>
+                        <span class="timeline-date">Completed 2025</span>
+                        <h3 class="timeline-institution">Kumutha Matric Higher Secondary School</h3>
+                        <h4 class="timeline-degree">Higher Secondary Education</h4>
+                        <p class="timeline-description">
+                            Acquired strong mathematical and sciences foundation, achieving an outstanding grade of 85.5% in final state board examinations.
+                        </p>
+                        <span class="timeline-badge">Secondary Education</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CERTIFICATIONS SECTION -->
+    <section class="certifications-section section-padding" id="certifications">
+        <div class="section-container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">// 05. VERIFIED DECREES</span>
+                <h2 class="section-title">CERTIFICATIONS</h2>
+                <div class="title-line"></div>
+            </div>
+
+            <div class="certifications-grid">
+                <!-- Cert 1 -->
+                <div class="cert-card-container" data-aos="fade-up" data-aos-delay="100">
+                    <div class="cert-card tilt-card">
+                        <div class="cert-glow"></div>
+                        <div class="cert-header">
+                            <span class="cert-tag cyan-tag">AI & ML</span>
+                            <div class="cert-icon-glow"><i class="fas fa-chart-line"></i></div>
+                        </div>
+                        <h3 class="cert-title">Introduction to Machine Learning with R</h3>
+                        <p class="cert-issuer">Credentials Verified</p>
+                        <div class="cert-footer">
+                            <div class="cert-barcode">||||| | ||||| | |||</div>
+                            <span class="cert-system">// VERIFIED</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cert 2 -->
+                <div class="cert-card-container" data-aos="fade-up" data-aos-delay="200">
+                    <div class="cert-card tilt-card">
+                        <div class="cert-glow"></div>
+                        <div class="cert-header">
+                            <span class="cert-tag purple-tag">Generative AI</span>
+                            <div class="cert-icon-glow"><i class="fas fa-brain"></i></div>
+                        </div>
+                        <h3 class="cert-title">Generative AI Foundation</h3>
+                        <p class="cert-issuer">Credentials Verified</p>
+                        <div class="cert-footer">
+                            <div class="cert-barcode">||| |||| | ||| ||</div>
+                            <span class="cert-system">// VERIFIED</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cert 3 -->
+                <div class="cert-card-container" data-aos="fade-up" data-aos-delay="300">
+                    <div class="cert-card tilt-card">
+                        <div class="cert-glow"></div>
+                        <div class="cert-header">
+                            <span class="cert-tag blue-tag">Cloud Computing</span>
+                            <div class="cert-icon-glow"><i class="fas fa-cloud"></i></div>
+                        </div>
+                        <h3 class="cert-title">Cloud Foundation</h3>
+                        <p class="cert-issuer">Credentials Verified</p>
+                        <div class="cert-footer">
+                            <div class="cert-barcode">|| |||| || | || |||</div>
+                            <span class="cert-system">// VERIFIED</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cert 4 -->
+                <div class="cert-card-container" data-aos="fade-up" data-aos-delay="400">
+                    <div class="cert-card tilt-card">
+                        <div class="cert-glow"></div>
+                        <div class="cert-header">
+                            <span class="cert-tag magenta-tag">Cybersecurity</span>
+                            <div class="cert-icon-glow"><i class="fas fa-shield-halved"></i></div>
+                        </div>
+                        <h3 class="cert-title">Ethical Hacking 101: Beginner’s Guide to Ethical Hacking</h3>
+                        <p class="cert-issuer">Credentials Verified</p>
+                        <div class="cert-footer">
+                            <div class="cert-barcode">|||| || || | ||||</div>
+                            <span class="cert-system">// VERIFIED</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RESUME SECTION -->
+    <section class="resume-section section-padding" id="resume">
+        <div class="section-container">
+            <div class="resume-wrapper" data-aos="zoom-in">
+                <div class="resume-glow"></div>
+                <div class="resume-inner">
+                    <div class="resume-details">
+                        <div class="resume-icon-large">
+                            <i class="far fa-file-pdf"></i>
+                        </div>
+                        <div class="resume-info-text">
+                            <h2 class="resume-title">ACCESS ACADEMIC DOSSIER</h2>
+                            <p class="resume-subtitle">Download my comprehensive PDF resume detailing academic background, tools, and technical proficiency.</p>
+                        </div>
+                    </div>
+                    <div class="resume-action">
+                        <a href="resume.pdf" download="Agalya_Subramaniam_Resume.pdf" class="btn btn-primary btn-glow download-resume-btn">
+                            <span>DOWNLOAD RESUME</span>
+                            <i class="fas fa-file-download"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact-section section-padding" id="contact">
+        <div class="section-container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">// 06. SECURE HANDSHAKE</span>
+                <h2 class="section-title">ESTABLISH COMMS</h2>
+                <div class="title-line"></div>
+            </div>
+
+            <div class="contact-grid">
+                <!-- Info cards -->
+                <div class="contact-info" data-aos="fade-right">
+                    <h3 class="contact-intro">Let's build something intelligent.</h3>
+                    <p class="contact-sub">Reach out via standard protocols, or initiate an encrypted neural packet using the secure form.</p>
+                    
+                    <div class="contact-cards-container">
+                        <!-- Card 1 -->
+                        <div class="contact-info-card">
+                            <div class="info-card-glow"></div>
+                            <div class="info-icon"><i class="fas fa-phone-alt"></i></div>
+                            <div class="info-details">
+                                <span class="info-label">PHONE CHANNEL</span>
+                                <a href="tel:+919384961770" class="info-value">+91 9384961770</a>
+                            </div>
+                        </div>
+
+                        <!-- Card 2 -->
+                        <div class="contact-info-card">
+                            <div class="info-card-glow"></div>
+                            <div class="info-icon"><i class="far fa-envelope"></i></div>
+                            <div class="info-details">
+                                <span class="info-label">EMAIL PACKET</span>
+                                <a href="mailto:agalma2007@gmail.com" class="info-value">agalma2007@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <!-- Card 3 -->
+                        <div class="contact-info-card">
+                            <div class="info-card-glow"></div>
+                            <div class="info-icon"><i class="fab fa-linkedin-in"></i></div>
+                            <div class="info-details">
+                                <span class="info-label">LINKEDIN PROFILE</span>
+                                <a href="https://www.linkedin.com/in/agalya-subramaniam-22ab86382" target="_blank" class="info-value">agalya-subramaniam</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form -->
+                <div class="contact-form-wrapper" data-aos="fade-left">
+                    <form class="glass-form" id="contactForm">
+                        <div class="form-title">
+                            <span class="term-prompt">user@agalya.ai:~$</span> send_message
+                        </div>
+                        <div class="input-group">
+                            <input type="text" id="formName" required placeholder=" ">
+                            <label for="formName">Ident / Name</label>
+                            <span class="input-bar"></span>
+                        </div>
+                        <div class="input-group">
+                            <input type="email" id="formEmail" required placeholder=" ">
+                            <label for="formEmail">Email Endpoint</label>
+                            <span class="input-bar"></span>
+                        </div>
+                        <div class="input-group">
+                            <textarea id="formMessage" rows="5" required placeholder=" "></textarea>
+                            <label for="formMessage">Message Payload</label>
+                            <span class="input-bar"></span>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-glow form-submit-btn" id="submitBtn">
+                            <span class="btn-text">TRANSMIT PACKET</span>
+                            <span class="btn-icon"><i class="fas fa-paper-plane"></i></span>
+                        </button>
+                        <div class="form-feedback" id="formFeedback"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-top">
+                <a href="#home" class="footer-logo">
+                    <span class="logo-bracket">&lt;</span>AGALYA<span class="logo-dot">.AI</span><span class="logo-bracket">&gt;</span>
+                </a>
+                <div class="footer-socials">
+                    <a href="https://www.linkedin.com/in/agalya-subramaniam-22ab86382" target="_blank" class="footer-social-link"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="mailto:agalma2007@gmail.com" class="footer-social-link"><i class="far fa-envelope"></i></a>
+                    <a href="#" class="footer-social-link"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+            <div class="footer-divider"></div>
+            <div class="footer-bottom">
+                <p class="copyright">&copy; 2026 Agalya Subramaniam | Designed with Creativity & AI</p>
+                <div class="sys-pulse-container">
+                    <span class="pulse-indicator"></span>
+                    <span class="pulse-text">SYSTEM ALL SYSTEMS NOMINAL</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <!-- GSAP for core smooth/micro animations and custom typing effects -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <!-- AOS Library for Scroll animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <!-- ParticlesJS -->
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <!-- Custom Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
